@@ -3,60 +3,185 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Открываем страницу храма</title>
-<link rel="canonical" href="https://taplink.cc/tainstvolubvi">
-<link rel="preconnect" href="https://taplink.cc">
-<link rel="preconnect" href="https://mc.yandex.ru">
-<meta http-equiv="refresh" content="4; url=https://taplink.cc/tainstvolubvi">
+<title>Храм святой новомученицы Екатерины Петроградской (Арской)</title>
+<meta name="description" content="Храм недалеко от Хабаровска, среди живописной природы. Литургия каждое воскресенье в 8.30, Крещение, Венчание, освящение жилья.">
+<link rel="canonical" href="https://tainstvolubvi.ru/">
+<link rel="icon" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tainstvolubvi.ru/">
+<meta property="og:title" content="Храм святой новомученицы Екатерины Петроградской (Арской)">
+<meta property="og:description" content="Тихое молитвенное место недалеко от Хабаровска. Литургия каждое воскресенье в 8.30.">
+<meta property="og:image" content="https://tainstvolubvi.ru/logo.png">
+<link rel="preload" href="/fonts/raleway-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Yandex Metrika, counter 114580701. Keep it: the stand QR links carry UTM tags, and this counter is how visits from them are counted. -->
 <script>
-// Count the visit (with its UTM tags) in Yandex Metrika, then leave for Taplink with the same query.
-(function () {
-  var TARGET = "https://taplink.cc/tainstvolubvi";
-  var COUNTER = 114580701;
-  var url = TARGET + location.search;
-  var left = false;
-  function leave() {
-    if (!left) { left = true; location.replace(url); }
-  }
-  // An ad blocker or a weak signal must not keep the visitor here.
-  setTimeout(leave, 1500);
-  window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
-  window.ym.l = Date.now();
-  var tag = document.createElement("script");
-  tag.async = true;
-  tag.src = "https://mc.yandex.ru/metrika/tag.js?id=" + COUNTER;
-  document.head.appendChild(tag);
-  ym(COUNTER, "init", { defer: true, ssr: true, clickmap: false, trackLinks: false, webvisor: false });
-  ym(COUNTER, "hit", location.href, { title: document.title, referer: document.referrer, callback: leave });
-})();
+  (function (m, e, t, r, i, k, a) {
+    m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+    m[i].l = 1 * new Date();
+    k = e.createElement(t); a = e.getElementsByTagName(t)[0];
+    k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+  })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=114580701", "ym");
+  ym(114580701, "init", { clickmap: false, trackLinks: true, accurateTrackBounce: true, webvisor: false });
 </script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114580701" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+
 <style>
-  :root { color-scheme: light dark; --bg: #faf7f2; --fg: #3b2f2a; --accent: #a5772f; --track: rgba(165, 119, 47, 0.2); }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #1d1a17; --fg: #eee6da; --accent: #d4a85a; --track: rgba(212, 168, 90, 0.2); }
+  /*
+   * The page repeats the Taplink page it replaced on 30.11.2026: same theme colors,
+   * fonts, background and sizes, measured from the live page at 375 px width.
+   * Taplink's Lato has no Cyrillic, so Russian body text falls back to the system
+   * sans-serif there too; only digits and Latin letters render in Lato.
+   */
+  @font-face { font-family: Raleway; font-weight: 700; font-display: swap; src: url(/fonts/raleway-700-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: Raleway; font-weight: 700; font-display: swap; src: url(/fonts/raleway-700-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: Lato; font-weight: 400; font-display: swap; src: url(/fonts/lato-400-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+  :root {
+    --bg: #374225; --button: #6a7e47; --text: #f4f6f8; --white: #fff;
+    --heading: Raleway, sans-serif; --body: Lato, sans-serif;
   }
-  html, body { height: 100%; margin: 0; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
-    padding: 0 16px; background: var(--bg); color: var(--fg); text-align: center;
-    font: 22px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0; color: var(--text);
+    background: var(--bg) url(/bg.jpg) no-repeat 50% 0 / auto 450px;
+    font: 17px/1.45 var(--body);
   }
-  .spinner {
-    width: 56px; height: 56px; border-radius: 50%;
-    border: 5px solid var(--track); border-top-color: var(--accent);
-    animation: spin 0.9s linear infinite;
+  main { max-width: 820px; margin: 0 auto; padding: 14px 14px 21px; }
+  a { color: inherit; }
+  .block { padding: 7px 0; }
+
+  .avatar { padding-top: 0; text-align: center; }
+  .avatar img { display: block; width: 125px; height: 125px; margin: 0 auto 7px; border-radius: 50%; }
+  .avatar h1 { margin: 0; font: 700 16px/1.2 var(--heading); color: var(--white); }
+
+  .break { height: 30px; display: flex; align-items: center; color: var(--text); }
+  .break::before, .break::after { content: ""; flex: 1; height: 1px; }
+  .break::before { background: linear-gradient(to right, transparent, rgba(244, 246, 248, 0.6)); }
+  .break::after { background: linear-gradient(to left, transparent, rgba(244, 246, 248, 0.6)); }
+  .break svg { width: 17px; height: 17px; margin: 0 10.5px; flex: none; }
+  .break.plain::before { background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.6) 50%, transparent); }
+  .break.plain::after { display: none; }
+
+  .text { font-size: 14px; line-height: 20.3px; }
+  .text p { margin: 0; }
+
+  h2 { margin: 0; font: 700 24px/1.4 var(--heading); text-transform: uppercase; color: var(--text); }
+  /* Taplink pulls a text block 11 px closer to the heading above it. */
+  .heading + .text { margin-top: -11px; }
+
+  .button {
+    display: flex; align-items: center; justify-content: center; min-height: 60px;
+    padding: 8px; border: 2px solid var(--button); border-radius: 40px;
+    background: var(--button); color: var(--white); text-align: center; text-decoration: none;
   }
-  p { margin: 0; }
-  .fallback { font-size: 18px; opacity: 0; animation: show 0.3s ease 2.5s forwards; }
-  .fallback a { color: var(--accent); }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  @keyframes show { to { opacity: 1; } }
+  .button > div { padding: 6px; }
+  .button b { display: block; font: 700 16px/1.2 var(--heading); text-transform: uppercase; }
+  .button small { display: block; margin-top: 3px; font: 400 14px/1.2 var(--body); }
+
+  .button.max {
+    border: 0; padding: 8px 56px 8px 8px;
+    background: radial-gradient(136.12% 140.74% at 99.77% 99.04%, #8d28c8 0%, #7c42fa 20%, #007aff 80%, #609ceb 100%);
+  }
+  .button.max svg { width: 42px; height: 25px; flex: none; fill: var(--white); }
+  .button.max b { flex: 1; padding: 6px; }
+
+  .media { list-style: none; margin: 0; padding: 0; }
+  .media li { display: flex; gap: 14px; align-items: flex-start; }
+  .media li + li { margin-top: 14px; }
+  .media svg { width: 24px; height: 24px; flex: none; fill: var(--text); margin-top: 2px; }
+  .media strong { display: block; font: 700 14px/20.3px var(--heading); text-transform: uppercase; }
+  .media span { display: block; font-size: 14px; line-height: 20.3px; }
 </style>
 </head>
 <body>
-<div class="spinner" aria-hidden="true"></div>
-<p>Открываем страницу храма…</p>
-<p class="fallback"><a href="https://taplink.cc/tainstvolubvi">Не открылась? Нажмите здесь</a></p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Icons from the Taplink page: Tabler "cross" (MIT), IcoFont dove, MAX logo glyph. -->
+  <symbol id="cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21h4v-9h5V8h-5V3h-4v5H5v4h5z"/></symbol>
+  <symbol id="dove" viewBox="0 0 32 32" fill="currentColor"><path d="M26.816 11.168c-.736.32-1.376.896-2.016 1.408-.512.448-.928.992-1.408 1.472-.192.192-.448.32-.704.48-.064-.384-.032-.64.064-.864.8-2.56-1.152-5.664-4.32-5.76-2.112-.096-4 .512-5.920 1.216l-5.376 1.888c-2.112.576-4.288 1.056-6.560.992.832.608 1.664 1.184 2.592 1.6 2.496 1.216 5.248 1.312 7.968 1.408.928.032 1.44.384 1.44.928 0 .608-.512.896-1.504.896-2.624-.032-5.056-.8-7.424-1.792L0 13.344l.448.768C1.504 15.84 2.912 17.184 4.48 18.4c3.2 2.4 6.784 4.032 10.56 5.216 3.424 1.056 6.656.448 9.312-2.016 1.088-1.024 1.952-2.336 2.816-3.584 1.344-1.856 2.464-3.872 4.832-4.672-1.504-2.496-2.976-3.104-5.184-2.176zm1.888 1.664c-.352 0-.608-.256-.608-.608s.256-.608.608-.608.608.288.608.608-.256.608-.608.608z"/></symbol>
+  <symbol id="max" viewBox="0 0 1031 1017"><path transform="matrix(1 0 0 -1 0 953)" d="M527 -61Q451 -61 404.5 -46.5Q358 -32 297 12Q278 -13 242 -33Q206 -53 170 -60.5Q134 -68 106 -59Q79 -50 76 -17Q76 32 66.5 76Q57 120 44 166Q29 222 15.5 288.5Q2 355 2 446Q2 554 44 647Q85 740 156.5 808Q228 876 323 914Q418 953 524 953Q630 953 722 912Q814 872 882.5 803Q951 734 990 641Q1029 548 1029 443Q1029 337 989 245Q949 153 880.5 85Q812 17 720 -22Q629 -61 527 -61ZM531 702Q479 705 434 689Q389 674 353.5 643Q318 612 294 567Q271 522 262 466Q254 420 256 371Q258 323 265.5 282.5Q273 242 284 215Q295 188 307 185Q317 183 339.5 199.5Q362 216 379 233Q406 215 437.5 202.5Q469 190 504 189Q557 186 605 204Q653 222 690.5 255Q728 288 752 333Q775 379 778 432Q781 484 762 532Q744 580 710 617Q676 654 630 677Q584 700 531 702Z"/></symbol>
+</svg>
+<main>
+
+  <header class="block avatar">
+    <img src="/logo.png" width="300" height="300" alt="Логотип храма: храм с куполами и семья у его стен">
+    <h1>Храм святой новомученицы Екатерины Петроградской (Арской)</h1>
+  </header>
+
+  <div class="block"><div class="break" aria-hidden="true"><svg><use href="#cross"/></svg></div></div>
+
+  <div class="block text">
+    <p><i>Храм находится недалеко от Хабаровска, среди живописной природы. Тихое молитвенное место, где под покровительством святой Екатерины строится не только храм, но и вся наша жизнь.</i></p>
+  </div>
+
+  <div class="block">
+    <a class="button" href="https://2gis.ru/khabarovsk/geo/70000001051495450/134.996669,48.303333"><div>
+      <b>Геолокация Храма</b>
+      <small>а также фотографии и отзывы</small>
+    </div></a>
+  </div>
+
+  <div class="block"><div class="break" aria-hidden="true"><svg><use href="#dove"/></svg></div></div>
+
+  <div class="block heading"><h2>Совершаемые таинства</h2></div>
+
+  <div class="block">
+    <ul class="media">
+      <li><svg aria-hidden="true"><use href="#dove"/></svg><div><strong>Божественная Литургия, Исповедь и Причастие + совместное чаепитие</strong><span>каждое воскресенье, начало в 8.30</span></div></li>
+      <li><svg aria-hidden="true"><use href="#dove"/></svg><div><strong>Таинство Крещения</strong><span>крестим детей и взрослых</span></div></li>
+      <li><svg aria-hidden="true"><use href="#dove"/></svg><div><strong>Таинство Венчания</strong><span>если брак официально зарегистрирован</span></div></li>
+      <li><svg aria-hidden="true"><use href="#dove"/></svg><div><strong>Освящение квартиры или дома</strong><span>выездное Таинство</span></div></li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <a class="button" href="https://vk.com/tainstvolubvi"><div>
+      <b>Страничка Храма в ВК</b>
+      <small>строительство как таинство любви</small>
+    </div></a>
+  </div>
+
+  <div class="block">
+    <a class="button" href="https://max.ru/join/3_c4hkghgRAWOOJD31EFFh477PPbtCqMQKxi5hI-bOM"><div>
+      <b>Новости прихода в MAX</b>
+      <small>группа духовной и молитвенной поддержки</small>
+    </div></a>
+  </div>
+
+  <div class="block"><div class="break" aria-hidden="true"><svg><use href="#cross"/></svg></div></div>
+
+  <div class="block heading"><h2>О храме</h2></div>
+
+  <div class="block text">
+    <p><i>Строительство Храма началось 16 ноября 2010 года. Он строится силами таких же простых людей, как мы с вами — и в этом есть особый смысл и благословение: здесь каждая вещь - с историей, сюда приходят не случайно и остаются, чтобы вместе созидать приходскую жизнь, участвовать в строительстве, благоустройстве, молитве и общих делах.</i></p>
+    <p>&nbsp;</p>
+    <p><i>По молитвам святой Екатерине, многие создали семьи, укрепили отношения, родили детей. Мы верим, что это особое место для исцеления души и исправления жизни. На втором этаже храма есть музей. Можно подняться и на колокольню. Приглашаем стать частью нашей дружной общины и большой семьи: вместе молиться, исповедоваться, спасаться и радоваться.</i></p>
+    <p>&nbsp;</p>
+    <p><i>Жертвуйте на развитие, строительство и благоустройство храма переводом на карту</i>: +79242192219 (сбер), с комментарием "на храм".</p>
+    <p>&nbsp;</p>
+    <p>Настоятель храма - протоиерей Константин Жигалин</p>
+  </div>
+
+  <div class="block"><div class="break" aria-hidden="true"><svg><use href="#dove"/></svg></div></div>
+
+  <div class="block heading"><h2>По вопросам крещения</h2></div>
+
+  <div class="block">
+    <a class="button max" href="https://max.ru/u/f9LHodD0cOL-UkPUVKPePYosNQLI23xykG8YpW_5fXX4fU8tF9_CtU-8tp8">
+      <svg aria-hidden="true"><use href="#max"/></svg><b>Артур Трофимов (MAX)</b>
+    </a>
+  </div>
+
+  <div class="block">
+    <a class="button max" href="https://max.ru/u/f9LHodD0cOLb_kPg7T7Q-m6XlxG1UYJGcMpDLMw-F8uWum1I5qHgOIk2sxA">
+      <svg aria-hidden="true"><use href="#max"/></svg><b>Юля Трофимова (MAX)</b>
+    </a>
+  </div>
+
+  <div class="block"><div class="break plain" aria-hidden="true"></div></div>
+
+</main>
 </body>
 </html>
