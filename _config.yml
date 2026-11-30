@@ -1,0 +1,6 @@
+# GitHub Pages runs Jekyll on this repository. The site is plain HTML;
+# this file only keeps notes for people and AI off tainstvolubvi.ru.
+exclude:
+  - README.md
+  - AGENTS.md
+  - docs
