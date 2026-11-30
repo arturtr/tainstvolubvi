@@ -9,6 +9,7 @@ Site of the parish church of the holy martyr Catherine Arskaya, served by GitHub
 - `bg.jpg` — the forest background of the Taplink theme, 2048×450, shown at the top over the theme green `#374225`.
 - `fonts/` — Raleway Bold (headings and buttons) and Lato Regular (Latin letters and digits in body text), both under the SIL Open Font License. Lato here has no Cyrillic, as on Taplink, so Russian body text uses the device's system font.
 - `404.html` — any unknown path shows "page not found" and moves to the home page after 3 s. Until 30.11.2026 every path redirected to Taplink, so old links still lead somewhere.
+- `yandex_ade0ff6af93bb9dc.html` — Yandex Webmaster ownership file (added 30.11.2026). Removing it drops the verification.
 - `img/` — images added by editors.
 - `AGENTS.md` — rules for AI editors (Codex reads it on its own). `docs/editing.md` — how Yulia edits the site through ChatGPT, in Russian. `_config.yml` keeps these notes and this README off the published site.
 - `CNAME` — binds the domain to GitHub Pages. Do not delete or rename it: the site falls off `tainstvolubvi.ru`.

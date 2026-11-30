@@ -9,6 +9,7 @@ This repository is the website of the parish church of the holy martyr Catherine
 - `ikonostas/index.html` — the iconostasis fundraising board. Its data is the `ICONS` object, one line per icon.
 - `logo.png`, `bg.jpg`, `fonts/` — images and fonts used by the pages. Put new images in `img/`.
 - `CNAME` — binds the domain. Never delete, rename or edit it: the site falls off `tainstvolubvi.ru`.
+- `yandex_ade0ff6af93bb9dc.html` — proves to Yandex Webmaster that the parish owns the domain. Never delete, rename or edit it.
 - `README.md`, `AGENTS.md`, `docs/` — notes for people and AI, excluded from the site by `_config.yml`.
 
 ## Must keep
